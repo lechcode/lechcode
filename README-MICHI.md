@@ -1,12 +1,12 @@
 # Lechcode-Website — kurz für Michi 👋
 
-Funktioniert wie bei **wairua**: jede Seite ist **eine HTML-Datei**, kein Build. So bastelst du weiter.
+Funktioniert ganz einfach: jede Seite ist **eine HTML-Datei**, kein Build. So bastelst du weiter.
 
 ## 👀 Nur ansehen
 Datei **`index.html`** doppelklicken → öffnet im Browser. Fertig.
 Live ist sie unter **https://lechcode.de**.
 
-## ✏️ Ändern (empfohlen: wie bei wairua)
+## ✏️ Ändern (empfohlen)
 1. **Repo holen** (einmalig):
    ```
    git clone https://github.com/Lechcode/lechcode.git
